@@ -1,0 +1,12 @@
+{
+  "agent_name": "Content Creation Agent",
+  "agent_id": "699eed4bad9cde16fe175fee",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "twitter": "string - Twitter/X post content, hook-driven and punchy",
+    "linkedin": "string - LinkedIn post with story arc structure",
+    "discord": "string - Discord message in casual, conversational tone"
+  }
+}

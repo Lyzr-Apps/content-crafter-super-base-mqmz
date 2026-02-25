@@ -1,0 +1,18 @@
+{
+  "agent_name": "Content Creation Agent",
+  "agent_id": "699eed4bad9cde16fe175fee",
+  "description": "Generates crisp, human-sounding, platform-specific content for Twitter, LinkedIn, and Discord. References user's writing examples and virality playbook from KB to match voice, humor, structure, and proven engagement principles.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "twitter": "string",
+    "linkedin": "string",
+    "discord": "string"
+  },
+  "example_response": {
+    "twitter": "Twitter/X post content, hook-driven and punchy",
+    "linkedin": "LinkedIn post with story arc structure",
+    "discord": "Discord message in casual, conversational tone"
+  }
+}
